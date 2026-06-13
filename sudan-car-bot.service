@@ -1,0 +1,17 @@
+[Unit]
+Description=Sudan Car Finder Telegram Bot — 1621 Security Group
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root/sudan_car_bot
+ExecStart=/usr/bin/python3 /root/sudan_car_bot/bot_enhanced.py
+Restart=always
+RestartSec=10
+StandardOutput=journald
+StandardError=journald
+SyslogIdentifier=sudan-car-bot
+
+[Install]
+WantedBy=multi-user.target
