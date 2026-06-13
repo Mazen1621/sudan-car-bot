@@ -2,7 +2,7 @@
 
 # 🚗 Sudan Car Finder Bot
 
-**AI-powered Telegram bot for locating stolen and missing vehicles in Sudan**
+**Telegram bot for locating stolen and missing vehicles in Sudan**
 
 [![Telegram](https://img.shields.io/badge/Telegram-Start%20Searching-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SudaCarsBot)
 
@@ -10,7 +10,7 @@
 [![Telegram Bot API](https://img.shields.io/badge/Telegram%20Bot%20API-20.6-26A5E4?style=flat-square&logo=telegram)](https://python-telegram-bot.org)
 [![Version](https://img.shields.io/badge/Version-1.0.2-orange?style=flat-square)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
-[![Powered by 1621](https://img.shields.io/badge/Powered%20by-1621%20Security%20Group-cc0000?style=flat-square)](https://github.com/1621)
+[![Powered by 1621](https://img.shields.io/badge/Powered%20by-1621%20Security%20Group-cc0000?style=flat-square)](https://github.com/Mazen1621)
 
 -----
 
@@ -176,6 +176,6 @@ MIT License — see <LICENSE> for details.
 
 [![Telegram](https://img.shields.io/badge/Telegram-Start%20Searching-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SudaCarsBot)
 
-*Powered by [1621 Security Group](https://github.com/1621)*
+*Powered by [1621 Security Group](https://github.com/Mazen1621)*
 
 </div>

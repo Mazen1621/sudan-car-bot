@@ -44,7 +44,8 @@ from supabase_scraper import (
 # CONFIG
 # ─────────────────────────────────────────────────────────
 
-TELEGRAM_BOT_TOKEN = "8883910220:AAE_iFOcZsMquu1WekkI5eLCGMl6vz4qv2k"
+import os
+TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 
 logging.basicConfig(
     format="%(asctime)s [%(levelname)s] %(name)s — %(message)s",
